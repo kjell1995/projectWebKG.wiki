@@ -10,7 +10,7 @@
 <ul>
 <li> Login mogelijkheid aanbieden (nieuwe gebruiker of bestaand account)</li>
 <li> Overzicht van te spelen games</li>
-<li> Info over hoe deze site gebruikt kan/moet worden</li></ul>
+<li> Info over hoe deze site gebruikt kan/moet worden</li>
 <li> Verschillende velden met gegevens van de nieuwe gebruiker</li>
 <li> E-mailadres wordt vergeleken met de reeds geregistreerde gebruikers, indien reeds geregistreerd vragen voor ander e-mailadres. Wachtwoord moet minstens 6 karakters lang zijn en mag niet zichtbaar zijn wanneer het is ingevuld.</li>
 </ul>
