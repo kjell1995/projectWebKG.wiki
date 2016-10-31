@@ -24,5 +24,5 @@
 <li>     Info pagina:</li>
 <ul><li>Mogelijkheden om geld op te laden</li>
 <li>    Hoe winst innen en regels om te innen?</li>
-<li>   Spelregels</li></ul>
+<li>   Spelregels</li></ul></ol>
 `
