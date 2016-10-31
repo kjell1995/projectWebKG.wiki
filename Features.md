@@ -1,10 +1,10 @@
 
 `<ol>     
-<li> Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.</li>
+<li> Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.
 <ul>
 <li> Neen: terug sturen van de pagina waarvan de gebruiker komt</li>
 <li> Ja: doorsturen naar de home page</li>
-</ul>
+</ul></li>
 
 <li> Home page:</li>
 <ul>
