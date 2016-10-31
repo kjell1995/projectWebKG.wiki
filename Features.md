@@ -1,8 +1,8 @@
 
-1 Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.
+1. Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.
 *     Neen: terug sturen van de pagina waarvan de gebruiker komt
 *     Ja: doorsturen naar de home page
-1 Home page:
+1. Home page:
 *     Login mogelijkheid aanbieden (nieuwe gebruiker of bestaand account)
 *     Overzicht van te spelen games
 *     Info over hoe deze site gebruikt kan/moet worden
