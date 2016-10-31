@@ -1,5 +1,6 @@
 
-1.     Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.
+`<OL>     
+<li> Bij openen site een pop-up venster met de melding dat je 18+ moet zijn.</li>
 *     Neen: terug sturen van de pagina waarvan de gebruiker komt
 *     Ja: doorsturen naar de home page
 2.     Home page:
@@ -23,3 +24,4 @@
 *     Mogelijkheden om geld op te laden
 *     Hoe winst innen en regels om te innen?
 *     Spelregels
+`
